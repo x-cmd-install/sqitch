@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,177 · **Forks**: 212 · **Open issues**: 574 · **Contributors**: 60
+- **Stars**: 3,177 · **Forks**: 211 · **Open issues**: 574 · **Contributors**: 60
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 0 | 0 | 0 | 0 | 1 | 0 |
-| last60d | 2026-09-29 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-08-30 | 0 | 1 | 0 | 1 | 1 | 2 |
-| last180d | 2026-06-01 | 0 | 3 | 0 | 2 | 4 | 4 |
-| 360d | 2025-12-03 | 1 | 3 | 0 | 3 | 6 | 8 |
-| last720d | 2024-12-08 | 5 | 27 | 2 | 14 | 12 | 63 |
+| 30d | 2026-10-30 | 0 | 0 | 0 | 0 | 1 | 0 |
+| last60d | 2026-09-30 | 0 | 0 | 0 | 0 | 1 | 0 |
+| 90d | 2026-08-31 | 0 | 1 | 0 | 1 | 1 | 2 |
+| last180d | 2026-06-02 | 0 | 3 | 0 | 2 | 4 | 4 |
+| 360d | 2025-12-04 | 1 | 3 | 0 | 3 | 6 | 8 |
+| last720d | 2024-12-09 | 5 | 27 | 2 | 14 | 12 | 63 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for sqitch lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T08:08:18Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:54:58Z._
