@@ -52,24 +52,36 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 15 · **Merged PRs**: 169 · **Open PRs**: 2 · **Closed issues**: 493 · **Open issues**: 81 · **Commits**: 3082
+- **Releases**: 15 · **Merged PRs**: 169 · **Open PRs**: 3 · **Closed issues**: 493 · **Open issues**: 81 · **Commits**: 3082
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-17 | 0 | 0 | 0 | 0 | 1 | 0 |
-| 90d | 2026-09-17 | 0 | 1 | 0 | 1 | 1 | 2 |
-| last180d | 2026-06-19 | 0 | 3 | 0 | 2 | 3 | 4 |
-| 360d | 2025-12-21 | 1 | 3 | 0 | 3 | 6 | 8 |
-| last720d | 2024-12-26 | 5 | 27 | 2 | 13 | 12 | 63 |
+| 30d | 2026-11-17 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-18 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-18 | 0 | 1 | 1 | 0 | 1 | 2 |
+| last180d | 2026-06-20 | 0 | 3 | 1 | 2 | 3 | 4 |
+| 360d | 2025-12-22 | 1 | 3 | 1 | 3 | 6 | 8 |
+| last720d | 2024-12-27 | 5 | 27 | 3 | 13 | 12 | 63 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
 | [App-Sqitch-v1.6.1.tar.gz](https://github.com/sqitchers/sqitch/releases/download/v1.6.1/App-Sqitch-v1.6.1.tar.gz) | 670.4 KiB | `native/unknown` |
+
+## Distribution status
+
+Reported by **29** distros on [repology.org](https://repology.org/project/sqitch). **9** are ✅ on the latest upstream release, **20** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `1.6.1` | ✅ latest |
+| Debian 14 | `1.6.1` | ✅ latest |
+| Debian 13 | `1.5.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.6.1` | ✅ latest |
+| Ubuntu 24.04 LTS | `1.4.1` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -80,4 +92,4 @@ Install metadata for sqitch lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T11:56:11Z._
+_Snapshot: `data/card/261217.yml` · 2026-12-17T09:25:27Z._
