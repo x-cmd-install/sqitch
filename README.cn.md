@@ -58,18 +58,30 @@ x install sqitch
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 1 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 1 | 0 | 1 | 0 |
-| 90d | 2026-09-25 | 0 | 1 | 1 | 0 | 1 | 0 |
-| last180d | 2026-06-27 | 0 | 3 | 1 | 2 | 3 | 4 |
-| 360d | 2025-12-29 | 1 | 3 | 1 | 3 | 6 | 8 |
-| last720d | 2025-01-03 | 5 | 22 | 3 | 13 | 12 | 56 |
+| 30d | 2026-11-25 | 0 | 0 | 1 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 1 | 0 | 1 | 0 |
+| 90d | 2026-09-26 | 0 | 0 | 1 | 0 | 1 | 0 |
+| last180d | 2026-06-28 | 0 | 3 | 1 | 2 | 3 | 4 |
+| 360d | 2025-12-30 | 1 | 3 | 1 | 3 | 6 | 8 |
+| last720d | 2025-01-04 | 5 | 20 | 3 | 13 | 12 | 55 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
 | [App-Sqitch-v1.6.1.tar.gz](https://github.com/sqitchers/sqitch/releases/download/v1.6.1/App-Sqitch-v1.6.1.tar.gz) | 670.4 KiB | `native/unknown` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/sqitch) 上共有 **30** 个发行版报告此项目。**10** 个 ✅ 已是最新上游版本，**20** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `1.6.1` | ✅ latest |
+| Debian 14 | `1.6.1` | ✅ latest |
+| Debian 13 | `1.5.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `1.6.1` | ✅ latest |
+| Ubuntu 24.04 LTS | `1.4.1` | ⚠️ outdated |
 
 ## 改进这些数据
 
@@ -80,4 +92,4 @@ sqitch 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261224.yml` · 2026-12-24T06:25:50Z._
+_数据快照: `data/card/261225.yml` · 2026-12-25T06:31:37Z._
